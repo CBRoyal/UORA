@@ -8,12 +8,15 @@
 #universal-orlando-resort-webpage{
     color: var(--universal-website-main-text-color);
     background-color: var(--universal-website-background-color);
+    font-family: "Permanent Marker", monospace;
+    font-size: 20px;
 }
 #universal-parks-website-navbar{
     overflow: hidden;
     background-color: var(--universal-website-navbar-background-color);
 }
 #universal-parks-website-navbar .universal-parks-navigation-links{
+    font-family: "Permanent Marker", monospace;
     font-size: 20px;
     color: var(--universal-website-navbar-link-color);
     text-align: center;
