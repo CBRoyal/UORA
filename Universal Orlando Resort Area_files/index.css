@@ -4,3 +4,7 @@
     --universal-website-navbar-background-color: #b8860b;
     --universal-website-navbar-link-color: #00008b;
 }
+#universal-orlando-resort-webpage{
+    color: var(--universal-website-main-text-color);
+    background-color: var(--universal-website-background-color);
+}
