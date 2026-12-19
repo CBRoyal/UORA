@@ -3,8 +3,20 @@
     --universal-website-main-text-color: #ffffff;
     --universal-website-navbar-background-color: #b8860b;
     --universal-website-navbar-link-color: #00008b;
+    --universal-website-navbar-link-hover-color: #006400;
 }
 #universal-orlando-resort-webpage{
     color: var(--universal-website-main-text-color);
     background-color: var(--universal-website-background-color);
+}
+#universal-parks-website-navbar{
+    overflow: hidden;
+    background-color: var(--universal-website-navbar-background-color);
+}
+#universal-parks-website-navbar .universal-parks-navigation-links{
+    font-size: 20px;
+    color: var(--universal-website-navbar-link-color);
+    text-align: center;
+    padding: 20px 20px;
+    text-decoration: none;
 }
