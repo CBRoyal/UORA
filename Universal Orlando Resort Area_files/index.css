@@ -40,3 +40,6 @@
     transform: scale(1.5, 1.5);
     color: var(--universal-website-navbar-link-hover-color);
 }
+#universal-parks-website-navbar .universal-parks-navigation-links:active .universal-parks-dropdown-menu-buttons:active{
+    transform: scale(1, 1);
+}
