@@ -26,3 +26,17 @@
 .universal-parks-dropdown-menus{
     overflow: hidden;
 }
+.universal-parks-dropdown-menus .universal-parks-dropdown-menu-buttons{
+    font-family: "Permanent Marker", monospace;
+    font-size: 20px;
+    color: var(--universal-website-navbar-link-color);
+    border: none;
+    outline: none;
+    padding: 20px 20px;
+    background-color: var(--universal-website-navbar-background-color);
+    margin: 0;
+}
+#universal-parks-website-navbar .universal-parks-navigation-links:hover .universal-parks-dropdown-menu-buttons:hover{
+    transform: scale(1.5, 1.5);
+    color: var(--universal-website-navbar-link-hover-color);
+}
