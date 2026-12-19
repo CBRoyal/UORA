@@ -5,6 +5,7 @@
     --universal-website-navbar-link-color: #00008b;
     --universal-website-navbar-link-hover-color: #006400;
     --univesal-website-navbar-dropdown-menu-box-shadow-color: rgba(0,0,0,0.2);
+    --universal-islands-of-adventure-card-text: #ff0000;
 }
 #universal-orlando-resort-webpage{
     color: var(--universal-website-main-text-color);
@@ -82,4 +83,8 @@
 }
 #universal-orlando-resort-webpage-theme-and-water-parks-header{
     margin-left: 470px;
+}
+#universal-islands-of-adventure-card{
+    background-image: url("UORA/Universal Orlando Resort Area_files/pngtree-earthy-brown-stone-background.png");
+    color: var(--universal-islands-of-adventure-card-text);
 }
