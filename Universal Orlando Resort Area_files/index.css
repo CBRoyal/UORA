@@ -233,3 +233,6 @@
     color: var(--universal-website-main-text-color);
     background-color: var(--universal-website-navbar-link-color);
 }
+#universal-orlando-resort-hotels-exploration-button:active{
+    transform: scale(1, 1);
+}
