@@ -24,6 +24,7 @@
     color: var(--universal-website-main-text-color);
     background-color: var(--universal-website-background-color);
     font-family: "Permanent Marker", monospace;
+    width: 100%;
     font-size: 20px;
 }
 #universal-parks-website-navbar{
