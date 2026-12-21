@@ -8,6 +8,8 @@
     --universal-islands-of-adventure-card-color: #a52a2a;
     --universal-islands-of-adventure-card-text-color: #ff0000;
     --universal-islands-of-adventure-card-exploration-button-color: #daa520;
+    --universal-studios-florida-card-color: #ffd700;
+    --universal-studios-florida-card-text-color: #ff8c00;
 }
 #universal-orlando-resort-webpage{
     color: var(--universal-website-main-text-color);
