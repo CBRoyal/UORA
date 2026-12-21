@@ -108,5 +108,6 @@
     transform: scale(1, 1);
 }
 #universal-studios-florida-card{
-    background-image: url("C:\Users\Balas\.vscode\.vscode\Caleb_Balas_My_Epic_Web_Portfolio\UORA\Universal Orlando Resort Area_files\golden-background-photo.jpg")
+    background-color: var(--universal-studios-florida-card-color);
+    color: var(--universal-studios-florida-card-text-color);
 }
