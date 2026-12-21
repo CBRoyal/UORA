@@ -88,3 +88,6 @@
     background-image: url("UORA/Universal Orlando Resort Area_files/pngtree-earthy-brown-stone-background.png");
     color: var(--universal-islands-of-adventure-card-text);
 }
+#universal-islands-of-adventure-exploration-button{
+    color: var(--universal-website-navbar-background-color);
+}
