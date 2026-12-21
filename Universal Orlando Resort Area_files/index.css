@@ -16,6 +16,7 @@
     --universal-volcano-bay-card-text-color: #7cfc00;
     --universal-volcano-bay-card-exploration-button-text-color: #ffa500;
     --universal-epic-universe-card-exploration-button-color: #ee82ee;
+    --universal-citywalk-dining-card-exploration-button-color: #a0522d;
 }
 #universal-orlando-resort-webpage{
     color: var(--universal-website-main-text-color);
@@ -162,5 +163,20 @@
     color: var(--universal-studios-florida-card-color);
 }
 #universal-epic-universe-exploration-button:active{
+    transform: scale(1, 1);
+}
+#universal-citywalk-dining-card{
+    background-color: var(--universal-studios-florida-card-text-color);
+}
+#universal-citywalk-dining-exploration-button{
+    margin-left: 80px;
+    color: var(--universal-studios-florida-card-exploration-button-text-color);
+    background-color: var(--universal-citywalk-dining-card-exploration-button-color);
+}
+#universal-citywalk-dining-exploration-button:hover{
+    transform: scale(1.5, 1.5);
+    color: var(--universal-islands-of-adventure-card-text-color);
+}
+#universal-citywalk-dining-exploration-button:active{
     transform: scale(1, 1);
 }
