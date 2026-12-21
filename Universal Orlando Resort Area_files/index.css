@@ -94,7 +94,7 @@
     color: var(--universal-islands-of-adventure-card-text-color);
 }
 #universal-islands-of-adventure-exploration-button{
-    left: 40px;
+    margin-left: 40px;
     color: var(--universal-website-navbar-background-color);
     background-color: var(--universal-islands-of-adventure-card-exploration-button-color);
 }
