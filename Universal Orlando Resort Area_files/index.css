@@ -6,6 +6,7 @@
     --universal-website-navbar-link-hover-color: #006400;
     --univesal-website-navbar-dropdown-menu-box-shadow-color: rgba(0,0,0,0.2);
     --universal-islands-of-adventure-card-text: #ff0000;
+    --universal-islands-of-adventure-card-exploration-button-color: #daa520;
 }
 #universal-orlando-resort-webpage{
     color: var(--universal-website-main-text-color);
@@ -90,4 +91,12 @@
 }
 #universal-islands-of-adventure-exploration-button{
     color: var(--universal-website-navbar-background-color);
+    background-color: var(--universal-islands-of-adventure-card-exploration-button-color);
+}
+#universal-islands-of-adventure-exploration-button:hover{
+    transform: scale(1.5, 1.5);
+    color: var(--universal-website-main-text-color);
+}
+#universal-islands-of-adventure-exploration-button:active{
+    transform: scale(1, 1);
 }
