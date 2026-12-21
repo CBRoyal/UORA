@@ -227,5 +227,9 @@
 #universal-orlando-resort-hotels-exploration-button{
     background-color: var(--universal-website-main-text-color);
     color: var(--universal-website-navbar-link-color);
-    padding-bottom: -40px;
+}
+#universal-orlando-resort-hotels-exploration-button:hover{
+    transform: scale(1.5, 1.5);
+    color: var(--universal-website-main-text-color);
+    background-color: var(--universal-website-navbar-link-color);
 }
