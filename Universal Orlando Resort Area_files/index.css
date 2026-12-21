@@ -190,10 +190,10 @@
     color: var(--universal-studios-florida-card-exploration-button-text-color);
 }
 #universal-citywalk-shopping-card-text{
-    margin-left: 105px;
+    margin-left: 115px;
 }
 #universal-citywalk-shopping-exploration-button{
-    margin-left: 100px;
+    margin-left: 110px;
     color: var(--universal-website-navbar-link-color);
     background-color: var(--universal-website-main-text-color);
 }
