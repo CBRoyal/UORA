@@ -204,3 +204,20 @@
 #universal-citywalk-shopping-exploration-button:active{
     transform: scale(1, 1);
 }
+#universal-citywalk-entertainment-card{
+    background-color: var(--universal-islands-of-adventure-card-text-color);
+}
+#universal-citywalk-entertainment-card-text{
+    margin-left: 80px;
+}
+#universal-citywalk-entertainment-exploration-button{
+    margin-left: 120px;
+    background-color: var(--universal-website-navbar-link-hover-color);
+}
+#universal-citywalk-entertainment-exploration-button:hover{
+    transform: scale(1.5, 1.5);
+    color: var(--universal-studios-florida-card-exploration-button-text-color);
+}
+#universal-citywalk-entertainment-exploration-button:active{
+    transform: scale(1, 1);
+}
