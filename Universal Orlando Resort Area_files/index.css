@@ -246,3 +246,8 @@
 #universal-orlando-resort-hotels-exploration-button:active{
     transform: scale(1, 1);
 }
+@media (max-width: 800px){
+#universal-orlando-resort-webpage-header{
+    margin-left: 400px;
+}  
+}
