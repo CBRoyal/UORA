@@ -130,3 +130,7 @@
 #universal-studios-florida-exploration-button:active{
     transform: scale(1, 1);
 }
+#universal-volcano-bay-card{
+    background-color: var(--universal-volcano-bay-card-color);
+    color: var(--universal-volcano-bay-card-text-color);
+}
