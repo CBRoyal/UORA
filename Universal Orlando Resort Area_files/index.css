@@ -12,6 +12,8 @@
     --universal-studios-florida-card-text-color: #ff8c00;
     --universal-studios-florida-card-exploration-button-color: #f4a460;
     --universal-studios-florida-card-exploration-button-text-color: #ffff00;
+    --universal-volcano-bay-card-color: #708090;
+    --universal-volcano-bay-card-text-color: #7cfc00;
 }
 #universal-orlando-resort-webpage{
     color: var(--universal-website-main-text-color);
