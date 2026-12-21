@@ -221,6 +221,9 @@
 #universal-citywalk-entertainment-exploration-button:active{
     transform: scale(1, 1);
 }
+#universal-orlando-resort-webpage-hotels-header{
+    margin-left: 50px;
+}
 #universal-orlando-resort-hotel-image{
     margin-right: 20px;
 }
