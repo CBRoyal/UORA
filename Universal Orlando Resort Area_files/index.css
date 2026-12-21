@@ -51,7 +51,7 @@
     background-color: var(--universal-website-navbar-background-color);
     margin: 0;
 }
-#universal-parks-website-navbar .universal-parks-navigation-links:hover .universal-parks-dropdown-menu-buttons:hover{
+#universal-parks-website-navbar .universal-parks-navigation-links:hover, .universal-parks-dropdown-menu-buttons:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-website-navbar-link-hover-color);
 }
