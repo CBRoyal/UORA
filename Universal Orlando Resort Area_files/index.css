@@ -151,3 +151,6 @@
     background-color: var(--universal-website-navbar-link-color);
     color: var(--universal-studios-florida-card-color);
 }
+#universal-epic-universe-exploration-button{
+    margin-left: 60px;
+}
