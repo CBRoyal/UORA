@@ -147,3 +147,7 @@
 #universal-volcano-bay-exploration-button:active{
     transform: scale(1, 1);
 }
+#universal-epic-universe-card{
+    background-color: var(--universal-website-navbar-link-color);
+    color: var(--universal-studios-florida-card-color);
+}
