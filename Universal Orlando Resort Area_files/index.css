@@ -225,6 +225,7 @@
     margin-right: 20px;
 }
 #universal-orlando-resort-hotels-exploration-button{
+    margin-left: 10px;
     background-color: var(--universal-website-main-text-color);
     color: var(--universal-website-navbar-link-color);
 }
