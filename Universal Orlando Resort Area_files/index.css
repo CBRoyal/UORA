@@ -29,7 +29,6 @@
 }
 #universal-parks-website-navbar{
     overflow: hidden;
-    width: 100%;
     background-color: var(--universal-website-navbar-background-color);
 }
 #universal-parks-website-navbar .universal-parks-navigation-links{
@@ -249,6 +248,9 @@
     transform: scale(1, 1);
 }
 @media (max-width: 800px){
+    #universal-parks-website-navbar{
+        width: 200px;
+    }
     #universal-orlando-resort-webpage-header{
     margin-left: 170px;
     }  
