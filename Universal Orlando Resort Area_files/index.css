@@ -248,9 +248,6 @@
     transform: scale(1, 1);
 }
 @media (max-width: 800px){
-    #universal-parks-website-navbar{
-        width: 662px;
-    }
     #universal-orlando-resort-webpage-header{
     margin-left: 170px;
     }  
