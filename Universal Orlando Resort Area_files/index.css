@@ -245,7 +245,10 @@
     transform: scale(1, 1);
 }
 @media (max-width: 800px){
-    #universal-orlando-resort-webpage-header, #universal-orlando-resort-main-image{
-    margin-left: 170px;
+    #universal-orlando-resort-webpage-header{
+        margin-left: 160px;
     }  
+    #universal-orlando-resort-main-image{
+        margin-left: 150px;
+    }
 }
