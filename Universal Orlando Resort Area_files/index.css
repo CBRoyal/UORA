@@ -263,7 +263,9 @@
     #universal-islands-of-adventure-card-text{
         margin-left: 40px;
     }
-    #universal-islands-of-adventure-exploration-button, #universal-studios-florida-exploration-button{
+    #universal-islands-of-adventure-exploration-button,
+    #universal-studios-florida-exploration-button, #universal-volcano-bay-exploration-button,
+    #universal-epic-universe-exploration-button{
         margin-left: 100px;
     }
 }
