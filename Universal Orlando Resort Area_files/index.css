@@ -245,6 +245,9 @@
     transform: scale(1, 1);
 }
 @media (max-width: 800px){
+    .universal-parks-dropdown-menu-button-links:hover .universal-parks-dropdown-navigation-menus{
+        display: none;
+    }
     #universal-orlando-resort-webpage-header{
         margin-left: 180px;
     }
