@@ -300,4 +300,7 @@
     #universal-orlando-resort-main-image{
         margin-left: 0px;
     }
+    #universal-orlando-resort-hotels-section-container{
+        flex-direction: column;
+    }
 }
