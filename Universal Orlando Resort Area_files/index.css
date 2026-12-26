@@ -285,4 +285,7 @@
     #universal-citywalk-shopping-card-text, #universal-citywalk-shopping-exploration-button{
         margin-left: 50px;
     }
+    #universal-citywalk-entertainment-card-text{
+        margin-left: 45px;
+    }
 }
