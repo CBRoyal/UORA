@@ -309,10 +309,6 @@
     #universal-orlando-resort-webpage-theme-and-water-parks-header{
         margin-left: 110px;
     }
-    #universal-orlando-resort-webpage-header,
-    #universal-orlando-resort-webpage-theme-and-water-parks-text{
-        margin-left: 60px;
-    }
     .card{
         margin-left: 60px;
         margin-bottom: 10px;
@@ -349,6 +345,8 @@
         margin-right: 0px;
         margin-left: 100px;
     }
+    #universal-orlando-resort-webpage-header,
+    #universal-orlando-resort-webpage-theme-and-water-parks-text,
     #universal-orlando-resort-hotels-section-text{
         margin-left: 60px;
     }
