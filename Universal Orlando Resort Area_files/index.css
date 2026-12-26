@@ -334,6 +334,19 @@
     #universal-orlando-resort-webpage-citywalk-header{
         margin-left: 120px;
     }
+    #universal-citywalk-dining-card-text{
+        margin-left: 160px;
+    }
+    #universal-citywalk-dining-exploration-button{
+        margin-left: 45px;
+    }
+    #universal-citywalk-entertainment-card-text{
+        margin-left: 20px;
+    }
+    #universal-citywalk-shopping-card-text, #universal-citywalk-shopping-exploration-button,
+    #universal-citywalk-entertainment-exploration-button{
+        margin-left: 50px;
+    }
     #universal-orlando-resort-webpage-hotels-header{
         margin-left: 200px;
     }
