@@ -329,14 +329,12 @@
     #universal-orlando-resort-webpage-citywalk-header, #universal-citywalk-dining-card-text{
         margin-left: 120px;
     }
-    #universal-islands-of-adventure-exploration-button,
-    #universal-studios-florida-exploration-button, #universal-volcano-bay-exploration-button,
-    #universal-epic-universe-exploration-button, #universal-citywalk-dining-exploration-button{
-        margin-left: 105px;
-    }
     #universal-citywalk-entertainment-card-text{
         margin-left: 20px;
     }
+    #universal-islands-of-adventure-exploration-button,
+    #universal-studios-florida-exploration-button, #universal-volcano-bay-exploration-button,
+    #universal-epic-universe-exploration-button, #universal-citywalk-dining-exploration-button,
     #universal-citywalk-shopping-card-text, #universal-citywalk-shopping-exploration-button,
     #universal-citywalk-entertainment-exploration-button{
         margin-left: 105px;
