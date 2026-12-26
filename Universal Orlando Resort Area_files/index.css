@@ -29,6 +29,7 @@
 }
 #universal-parks-website-navbar{
     overflow: hidden;
+    width: 100%;
     background-color: var(--universal-website-navbar-background-color);
 }
 #universal-parks-website-navbar .universal-parks-navigation-links{
