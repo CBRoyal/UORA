@@ -320,6 +320,11 @@
     #universal-islands-of-adventure-card-text{
         margin-left: 45px;
     }
+    #universal-islands-of-adventure-exploration-button,
+    #universal-studios-florida-exploration-button, #universal-volcano-bay-exploration-button,
+    #universal-epic-universe-exploration-button{
+        margin-left: 105px;
+    }
     #universal-orlando-resort-webpage-hotels-header{
         margin-left: 200px;
     }
