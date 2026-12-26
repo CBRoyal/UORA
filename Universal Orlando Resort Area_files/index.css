@@ -296,3 +296,8 @@
         margin-left: 350px;
     }
 }
+@media (max-width: 500px){
+    #universal-orlando-resort-main-image{
+        margin-left: 80px;
+    }
+}
