@@ -251,18 +251,14 @@
     #universal-orlando-resort-main-image{
         margin-left: 140px;
     }
-    #universal-orlando-resort-page-main-description-text{
-        margin-left: 40px;
-    }
     #universal-orlando-resort-webpage-theme-and-water-parks-header{
         margin-left: 200px;
-    }
-    #universal-orlando-resort-webpage-theme-and-water-parks-text{
-        margin-left: 40px;
     }
     #universal-islands-of-adventure-card{
         margin-bottom: 10px;
     }
+    #universal-orlando-resort-page-main-description-text,
+    #universal-orlando-resort-webpage-theme-and-water-parks-text,
     #universal-islands-of-adventure-card-text{
         margin-left: 40px;
     }
