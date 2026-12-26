@@ -282,10 +282,7 @@
     #universal-citywalk-dining-exploration-button{
         margin-left: 45px;
     }
-    #universal-citywalk-shopping-card-text{
-        margin-left: 50px;
-    }
-    #universal-citywalk-shopping-exploration-button{
+    #universal-citywalk-shopping-card-text, #universal-citywalk-shopping-exploration-button{
         margin-left: 50px;
     }
 }
