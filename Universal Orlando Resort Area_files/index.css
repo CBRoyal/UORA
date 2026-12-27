@@ -75,8 +75,8 @@
     text-align: center;
 }
 .universal-parks-dropdown-navigation-menus .universal-parks-navigation-links:hover{
-    background-color: var(--universal-website-background-color);
-    color: var(--universal-website-main-text-color);
+    background-color: var(--universal-website-navbar-background-color);
+    color: var(--universal-website-background-color);
     transform: scale(1.5, 1.5);
 }
 .universal-parks-dropdown-navigation-menus .universal-parks-navigation-links:active{
